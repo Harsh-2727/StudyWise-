@@ -1,0 +1,10 @@
+subject,topic,difficulty,confidence,weightage,exam_date
+Mathematics,Matrices and Determinants,4,2,5,2026-10-09
+Mathematics,Differential Equations,5,1,4,2026-10-09
+Physics,Kinematics,2,4,3,2026-10-14
+Physics,Electrostatics,4,2,4,2026-10-14
+Programming,Loops and Functions,3,3,5,2026-10-22
+Programming,File Handling,3,2,3,2026-10-22
+Chemistry,Chemical Bonding,3,3,3,2026-11-10
+English,Technical Report Writing,2,4,2,2026-12-01
+English,verb,3,4,5,2026-12-04
